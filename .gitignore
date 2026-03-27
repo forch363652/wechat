@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+/.kotlin
+
+# 签名密钥勿提交
+*.keystore
+*.jks
